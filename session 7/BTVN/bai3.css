@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* ===== KHU VỰC NHA SĨ ===== */
+.dentist-section {
+    width: 350px;
+    border: 1px solid #000;
+    margin: 40px auto;
+}
+
+/* Tiêu đề */
+.dentist-title {
+    padding: 10px;
+    font-weight: bold;
+    color: orange;
+    border-bottom: 1px solid #000;
+}
+
+/* Thẻ nha sĩ */
+.dentist-card img {
+    width: 100%;
+    display: block;
+}
+
+/* Nội dung */
+.dentist-info {
+    padding: 15px;
+}
+
+.dentist-info h3 {
+    margin: 0 0 5px;
+    font-size: 18px;
+}
+
+.specialty {
+    color: #1eff29;
+    margin: 0 0 10px;
+    font-weight: bold;
+}
+
+.description {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+}

@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6f9;
+}
+
+/* Card chính */
+.treatment-card {
+    width: 500px;
+    background-color: #fff;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Header */
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-header h2 {
+    margin: 0;
+}
+
+/* Trạng thái */
+.status {
+    background-color: #ffd59e;
+    color: #c76b00;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Thông tin */
+.card-info p {
+    margin: 10px 0;
+}
+
+.card-info i {
+    margin-right: 6px;
+}
+
+/* Tiến trình */
+.progress-section {
+    margin-top: 15px;
+}
+
+.progress-title {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Thanh tiến trình */
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: #eee;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.progress {
+    width: 65%;              /* % hoàn thành */
+    height: 100%;
+    background-color: #2dff2d;
+    border-radius: 10px;
+}
+
+/* Ngày tháng */
+.progress-section p {
+    margin: 5px 0;
+    font-size: 14px;
+}

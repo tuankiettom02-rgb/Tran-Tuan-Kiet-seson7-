@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Card chính */
+.booking-card {
+    width: 320px;
+    background-color: #fff;
+    border-radius: 15px;
+    margin: 40px auto;
+    position: relative; /* để HOT định vị theo card */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* HOT */
+.hot {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Header */
+.card-header {
+    background-color: #3cf5e5;
+    padding: 20px;
+    text-align: center;
+
+    font-family: cursive; /* font chữ cursive */
+    font-size: 22px;
+    font-weight: bold;
+
+    border-radius: 15px 15px 0 0;
+}
+
+/* Body */
+.card-body {
+    padding: 20px;
+}
+
+.card-body p {
+    margin: 10px 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+}
+
+/* Highlight chữ xanh */
+.highlight {
+    color: #00cc44;
+    font-weight: bold;
+}
+
+/* Giá */
+.price {
+    color: #00cc44;
+    font-weight: bold;
+}
+
+/* Footer */
+.card-footer {
+    padding: 20px;
+    text-align: center;
+}
+
+/* Nút */
+.card-footer button {
+    width: 100%;
+    padding: 12px;
+    background-color: #00d9ff;
+    border: none;
+    border-radius: 25px;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
